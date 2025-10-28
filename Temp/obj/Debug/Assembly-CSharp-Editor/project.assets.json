@@ -1,0 +1,112 @@
+{
+  "version": 3,
+  "targets": {
+    ".NETStandard,Version=v2.1": {
+      "Assembly-CSharp/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "dependencies": {
+          "DevDunk.ShadowReceiver.Editor": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Assembly-CSharp.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Assembly-CSharp.dll": {}
+        }
+      },
+      "DevDunk.ShadowReceiver.Editor/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "compile": {
+          "bin/placeholder/DevDunk.ShadowReceiver.Editor.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DevDunk.ShadowReceiver.Editor.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Assembly-CSharp/1.0.0": {
+      "type": "project",
+      "path": "Assembly-CSharp.csproj",
+      "msbuildProject": "Assembly-CSharp.csproj"
+    },
+    "DevDunk.ShadowReceiver.Editor/1.0.0": {
+      "type": "project",
+      "path": "DevDunk.ShadowReceiver.Editor.csproj",
+      "msbuildProject": "DevDunk.ShadowReceiver.Editor.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    ".NETStandard,Version=v2.1": [
+      "Assembly-CSharp >= 1.0.0",
+      "DevDunk.ShadowReceiver.Editor >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\ypriy\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\ypriy\\Desktop\\d\\AR GAME\\Assembly-CSharp-Editor.csproj",
+      "projectName": "Assembly-CSharp-Editor",
+      "projectPath": "C:\\Users\\ypriy\\Desktop\\d\\AR GAME\\Assembly-CSharp-Editor.csproj",
+      "packagesPath": "C:\\Users\\ypriy\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\ypriy\\Desktop\\d\\AR GAME\\Temp\\obj\\Debug\\Assembly-CSharp-Editor\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\ypriy\\AppData\\Roaming\\NuGet\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "netstandard2.1"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "projectReferences": {
+            "C:\\Users\\ypriy\\Desktop\\d\\AR GAME\\Assembly-CSharp.csproj": {
+              "projectPath": "C:\\Users\\ypriy\\Desktop\\d\\AR GAME\\Assembly-CSharp.csproj"
+            },
+            "C:\\Users\\ypriy\\Desktop\\d\\AR GAME\\DevDunk.ShadowReceiver.Editor.csproj": {
+              "projectPath": "C:\\Users\\ypriy\\Desktop\\d\\AR GAME\\DevDunk.ShadowReceiver.Editor.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "all"
+      },
+      "SdkAnalysisLevel": "9.0.100"
+    },
+    "frameworks": {
+      "netstandard2.1": {
+        "targetAlias": "netstandard2.1",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.100-rc.2.24474.11\\RuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
